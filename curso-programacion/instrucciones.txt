@@ -1,0 +1,15 @@
+Hola Claude. Estoy iniciando la migración de un curso de programación. En esta carpeta raíz tienes dos archivos fundamentales: index.html (el contenido actual) y lineamientos_curso.md (la metodología pedagógica).
+
+Tu tarea es:
+
+Analizar: Lee ambos archivos para entender qué contenido rescatar y bajo qué reglas educativas trabajar.
+
+Arquitectura: Propón una estructura de componentes modernos en src/components (ej: un Hero impactante, tarjetas para los módulos del curso y secciones para las hojas de cálculo), tambien quiero una seccion de acceso 
+para cada estudiante, donde el usuario es su nombre y la contraseña es su numero de telefono: Carlos 04129267390, maria 04241218032, ronaldo 04149027964, keyverlin 04167188796. la idea es que las tareas las respondan cada uno directamente en su seccion y yo pueda acceder a ellas
+vamos a comenzar con un examen muy basico de seleccion simple de atajos basicos de teclado y diferencias entre google sheet y excel, cada uno debe responder el examen de 20 preguntas y aprueba con 80% diseña el examen
+
+Estética: Diseña una interfaz 'Dark Mode' profesional usando Tailwind CSS. Inspírate en una estética moderna, sugiere el mejor stack  para que no parezca una página básica.
+
+Modernización: Usa lucide-react para iconos y asegúrate de que el código sea limpio y modular.
+
+Antes de escribir código, preséntame el plan de acción y la estructura de archivos que sugieres.
